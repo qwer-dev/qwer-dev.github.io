@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>QWER.DEV</title>
+<meta name="description" content="초등 4학년 개발자 QWER.DEV의 게임 목록">
+<meta property="og:title" content="QWER.DEV">
+<meta property="og:description" content="초등 4학년 개발자의 게임 목록">
+<meta property="og:type" content="website">
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body {
+    min-height:100vh; display:flex; flex-direction:column;
+    background:
+      radial-gradient(600px 400px at 85% 0%, rgba(184,230,46,.08), transparent 60%),
+      linear-gradient(rgba(255,255,255,.035) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(255,255,255,.035) 1px, transparent 1px),
+      #10142e;
+    background-size:auto, 28px 28px, 28px 28px, auto;
+    color:#eef2e4;
+    font-family:'Pretendard Variable',Pretendard,-apple-system,sans-serif;
+  }
+  main { flex:1; width:100%; max-width:720px; margin:0 auto; padding:56px 24px 40px; }
+  h1 { font-family:ui-monospace,'Courier New',monospace; font-size:44px; letter-spacing:1px; color:#b8e62e; }
+  .sub { margin-top:10px; font-size:16px; font-weight:600; opacity:.9; }
+  .rule { border:none; border-top:2px dotted rgba(184,230,46,.45); margin:34px 0; }
+  .card {
+    display:block; text-decoration:none; color:inherit;
+    border:2px solid rgba(184,230,46,.55); border-radius:14px;
+    padding:24px 22px; background:rgba(255,255,255,.04);
+  }
+  .card:hover, .card:focus { background:rgba(184,230,46,.10); }
+  .num { font-family:ui-monospace,'Courier New',monospace; font-size:13px; letter-spacing:2px; color:#b8e62e; }
+  .name { font-family:ui-monospace,'Courier New',monospace; margin-top:8px; font-size:26px; letter-spacing:1px; }
+  .desc { margin-top:10px; font-size:15px; line-height:1.6; opacity:.9; }
+  .ver { font-family:ui-monospace,'Courier New',monospace; margin-top:14px; font-size:12px; opacity:.7; }
+  footer {
+    display:flex; justify-content:space-between; align-items:center;
+    width:100%; max-width:720px; margin:0 auto;
+    padding:16px 24px 26px; font-family:ui-monospace,'Courier New',monospace; font-size:12px; opacity:.75;
+  }
+</style>
+</head>
+<body>
+<main>
+  <h1>QWER.DEV</h1>
+  <p class="sub">초등 4학년 개발자</p>
+  <hr class="rule">
+  <a class="card" href="qwer-01-neon-defense-v1.1.html">
+    <div class="num">01</div>
+    <div class="name">NEON DEFENSE</div>
+    <p class="desc">타워를 세워 몰려오는 적을 막는 디펜스 게임.</p>
+    <div class="ver">v1.1</div>
+  </a>
+</main>
+<footer>
+  <span>GAME LIST</span>
+  <span>QWER.DEV</span>
+</footer>
+</body>
+</html>
